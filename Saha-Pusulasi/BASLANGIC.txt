@@ -1,0 +1,10 @@
+SAHA PUSULASI - TEK DOSYALIK AÇILABİLİR SÜRÜM
+
+1) ZIP dosyasını bilgisayarına indir.
+2) Sağ tık > Tümünü ayıkla.
+3) Klasörün içindeki index.html dosyasına çift tıkla.
+4) Site Chrome, Edge veya Firefox'ta açılır.
+
+İnternet bağlantısı, dışarıdan yüklenen örnek fotoğrafların görünmesi için gereklidir.
+Bu sürüm yerel demo/prototiptir. Canlı skor, gerçek veri tabanı, güvenli yönetici girişi ve reklam ağı bağlantısı henüz yoktur.
+Yönetim ekranında eklediğin içerikler yalnızca aynı tarayıcının localStorage alanında saklanır.
